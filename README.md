@@ -14,3 +14,11 @@ The simulated environment consists of multiple network segments separated by VLA
 - 4x End Devices (PCs)
 - 1x Server
 
+### Network Segmentation
+The network is divided into three VLANs:
+
+| VLAN ID | Name | Network | Purpose |
+|--------|-------|---------|---------|
+| 10 | ADMIN | 192.168.10.0/24 | Administration |
+| 20 | STAFF | 192.168.20.0/24 | Employees |
+| 30 | GUEST | 192.168.30.0/24 | Guest network |
