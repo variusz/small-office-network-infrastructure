@@ -59,7 +59,7 @@ The project includes practical verification using Cisco IOS commands and network
 
 ### Project Status
 
-**In Progress((
+**In Progress**
 
 The project is being developed step by step. Network configuration, connectivity testing, security rules, and technical documentation will be added as each stage is completed.
 
