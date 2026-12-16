@@ -45,26 +45,37 @@ The network is divided into three VLANs:
 - Document network configuration and infrastructure.
 
 ### Testing and Troubleshooting
-The project includes practical verification using Cisco IOS commands and network diagnostic tools, including:
+The network was verified using Cisco IOS commands and client-side diagnostic tools.
 - show ip interface brief
 - show vlan brief
 - show interfaces trunk
-- show ip route
+- show access-lists
+- show ip dhcp pool
 - ping
-- tracert
+- ipconfig
+- nslookup
 
 ### Tools
 - Cisco Packet Tracer
 - Cisco IOS CLI
 - Git and GitHub
 
+### Repository Structure
+
+- `topology/` – network topology diagram
+- `configurations/` – router and switch configurations
+- `documentation/` – IP addressing plan and test results
+- `packet-tracer/` – Cisco Packet Tracer project file
+
 ### Project Status
 
-**In Progress**
+**Completed**
 
-The project is being developed step by step. Network configuration, connectivity testing, security rules, and technical documentation will be added as each stage is completed.
+The network infrastructure has been configured, tested, and documented in Cisco Packet Tracer.
 
 ### Limitations
 This is an educational network simulation created in Cisco Packet Tracer. It does not represent a production environment or a fully deployed enterprise network.
 
+### Author
+**Mariusz M.**
 Personal network infrastructure learning project – 2026.
