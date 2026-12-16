@@ -1,0 +1,63 @@
+! ==========================================
+! Small Office Network Infrastructure Lab
+! Device: SW1 – Cisco Catalyst 2960
+! Platform: Cisco Packet Tracer
+! ==========================================
+
+hostname SW1
+
+! ------------------------------------------
+! VLAN Configuration
+! ------------------------------------------
+
+vlan 10
+name ADMIN
+
+vlan 20
+name STAFF
+
+vlan 30
+name GUEST
+
+! ------------------------------------------
+! Access Ports
+! ------------------------------------------
+
+! PC0 – VLAN 10 ADMIN
+interface FastEthernet0/1
+switchport mode access
+switchport access vlan 10
+
+! PC1 – VLAN 20 STAFF
+interface FastEthernet0/2
+switchport mode access
+switchport access vlan 20
+
+! Server – VLAN 10 ADMIN
+interface FastEthernet0/3
+switchport mode access
+switchport access vlan 10
+
+! ------------------------------------------
+! Trunk Ports
+! ------------------------------------------
+
+! Uplink to R1
+interface GigabitEthernet0/1
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30
+
+! Uplink to SW2
+interface GigabitEthernet0/2
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30
+
+! ------------------------------------------
+! Spanning Tree
+! ------------------------------------------
+
+spanning-tree mode pvst
+
+! ==========================================
+! End of SW1 configuration
+! ==========================================
