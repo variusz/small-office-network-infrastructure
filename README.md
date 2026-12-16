@@ -78,4 +78,5 @@ This is an educational network simulation created in Cisco Packet Tracer. It doe
 
 ### Author
 **Mariusz M.**
+
 Personal network infrastructure learning project – 2026.
