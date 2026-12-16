@@ -7,6 +7,7 @@ The goal of this project is to design, configure, and document a small enterpris
 The simulated environment consists of multiple network segments separated by VLANs, with inter-VLAN routing, automatic IP address assignment, and basic access control.
 
 ### Network Topology
+![Network Topology](topology/network-topology.png)
 
 **Devices:**
 - 1x Cisco 1941 Router
