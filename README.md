@@ -54,6 +54,7 @@ The network was verified using Cisco IOS commands and client-side diagnostic too
 - ping
 - ipconfig
 - nslookup
+- tracert
 
 ### Tools
 - Cisco Packet Tracer
